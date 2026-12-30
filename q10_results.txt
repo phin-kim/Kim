@@ -1,0 +1,406 @@
+=== Q3 (143.1s | stop) ===
+To find the **average speed** for the entire round trip, we must use the definition of average speed:
+
+$$ \text{Average Speed} = \frac{\text{Total Distance}}{\text{Total Time}} $$
+
+It is a common mistake to calculate the arithmetic mean of the speeds ($\frac{60 + 30}{2}$), but this only works if equal distances are traveled at those specific times. Since the car travels different distances (or rather, covers the same distance twice) at different rates, we must sum up all the actual time taken for each leg of the journey and divide by the total distance covered.
+
+### Step 1: Calculate the Total Distance
+The round trip consists of going from A to B and then back from B to A.
+*   One-way distance = $60 \text{ km}$
+*   Round-trip distance ($D_{\text{total}}$) = $2 \times 60 \text{ km} = 120 \text{ km}$
+
+### Step 2: Calculate the Time for Each Leg
+Time is calculated using the formula $\text{Time} = \frac{\text{Distance}}{\text{Speed}}$.
+
+**Leg 1 (A to B):**
+*   Distance ($d_1$) = $60 \text{ km}$
+*   Speed ($v_1$) = $60 \text{ km/h}$
+$$ t_1 = \frac{60}{60} = 1 \text{ hour} $$
+
+**Leg 2 (B to A):**
+*   Distance ($d_2$) = $60 \text{ km}$
+*   Speed ($v_2$) = $30 \text{ km/h}$
+$$ t_2 = \frac{60}{30} = 2 \text{ hours} $$
+
+### Step 3: Calculate Total Time and Average Speed
+Now, sum the times to get the total time for the round trip ($T_{\text{total}}$):
+$$ T_{\text{total}} = t_1 + t_2 = 1 \text{ hour} + 2 \text{ hours} = 3 \text{ hours} $$
+
+Now, apply the average speed formula:
+$$ v_{\text{avg}} = \frac{T_{\text{total}}}{D_{\text{total}}} $$
+$$ v_{\text{avg}} = \frac{3 \text{ hours}}{120 \text{ km}} $$
+
+### Step 4: Final Calculation and Simplification
+$$ v_{\text{avg}} = \frac{3}{120} \text{ km/h} $$
+
+Divide the numerator and denominator by their greatest common divisor (which is 3):
+*   $3 \div 3 = 1$
+*   $120 \div 3 = 40$
+
+$$ v_{\text{avg}} = \frac{1}{40} \text{ km/h} $$
+
+To convert this to a more readable decimal:
+$$ \frac{1}{40} = 0.025 $$
+
+### Conclusion
+The average speed for the entire round trip is **$\frac{1}{40}$ km/h** (or $0.025$ km/h).
+
+=== Q4 (277.7s | length) ===
+Let's break down the clues step by step to determine which server runs which task:
+
+1.  **Analyze Clue (3):** "The server running Database is alphabetically right before the server running API."
+    *   The possible servers are Alpha, Beta, Gamma, Delta.
+    *   Alphabetical order of these names starts with A, B, G, D... Wait, let's look at the full list: **Alpha**, **Beta**, **Gamma**, **Delta**.
+    *   If "right before" refers to alphabetical position in this specific set (A < B < C/D): Alpha is first. Beta is second. Gamma is third. Delta is fourth.
+    *   However, usually, these puzzles imply the standard alphabet unless specified otherwise. Let's re-evaluate based on the names provided: **Alpha**, **Beta**, **Gamma**, **Delta**.
+        *   Alphabetical order of full names: Alpha (A), Beta (B), Gamma (G), Delta (D). This is messy because D comes before G in standard alphabet, but "right before" implies immediate predecessor.
+    *   Let's try the strict alphabetical order of just these four words: **Alpha**, **Beta**, **Delta**... wait, where does Gamma fit? A < B < C/D < E/F/G. So Alpha (A), Beta (B), Delta (D). Where is Gamma? It starts with 'G'.
+    *   Let's assume the standard alphabet order for the names: **Alpha**, **Beta**, **Delta**... wait, Gamma comes after Beta and before Delta in standard English spelling? No. A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z.
+    *   Standard Alphabetical Order of the names: **Alpha**, **Beta**, **Delta**... wait, Gamma is between Beta and Delta? Yes (B < G < D). No, that's wrong. B comes before G. G comes after H. Wait. A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z.
+    *   Let's list the names again: Alpha, Beta, Gamma, Delta.
+        *   Alphabetical order of these specific strings: **Alpha**, **Beta**, **Delta**... wait, where is G? A < B < C/D/E/F/G/H/I/J/K/L/M/N/O/P/Q-R-S-T-U/V/W/X/Y/Z.
+        *   Actually, let's just look at the first letters: Alpha (A), Beta (B), Gamma (G), Delta (D).
+        *   Standard Alphabetical Order of these four words: **Alpha**, **Beta**, **Delta**... wait, G comes after B and before D? No. A < B < C/D/E/F/G/H/I/J/K/L/M/N/O/P/Q-R-S-T/U/V/W/X/Y/Z. Wait, Gamma starts with 'G'. Delta starts with 'D'.
+        *   Order: Alpha (A), Beta (B). Then comes... wait, is there a word starting with C or E? No. So the order of first letters is A, B, D, G.
+        *   Therefore, **Alpha** < **Beta** < **Delta**? No, Delta starts with 'D', Gamma starts with 'G'. In standard alphabet: Alpha (A), Beta (B), Gamma (G)... wait, where does C and E go? They aren't in the list. So A < B < D < G.
+        *   Let's re-read Clue 3 carefully: "The server running Database is alphabetically right before the server running API."
+        *   If we assume standard alphabetical sorting of all four names {Alpha, Beta, Gamma, Delta}:
+            1. Alpha (A)
+            2. Beta (B)
+            3. **Delta** (D)? No, G comes after D? A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-P-Q-R-S-T-U-V-W-X-Y-Z. Yes! Delta is before Gamma in standard alphabet.
+            *   Let's verify: Alpha < Beta < Delta < Gamma.
+            *   So if Database (D) runs right before API (G), then **Delta** must be the database server and **Gamma** must be the API server? Or could it be that "right before" implies immediate neighbors in a specific subset?
+    *   Let's reconsider the standard interpretation of such puzzles. Often, they imply alphabetical order based on the full name string provided: Alpha, Beta, Gamma, Delta.
+        *   Sorted list: **Alpha**, **Beta**, **Delta**... wait, G comes after D. So A < B < D < G.
+        *   If Database is right before API (Gamma), then Database = Delta and API = Gamma? Or maybe the names are meant to be sorted differently?
+    *   Let's look at Clue 1: "Alpha does not run Backup or Database." This implies Alpha cannot be Beta, Gamma, or Delta. So **Beta** must be either Email or API (since it can't do Backup/Database). Wait, if Alpha is excluded from {Backup, Database}, then the remaining tasks are Email and API? No, there are 4 servers and 4 tasks.
+    *   Let's restart with strict logic without assuming "Gamma" comes after "Delta".
+
+**Step-by-Step Deduction:**
+
+1.  **Task Assignment Constraints (Clue 3):**
+    *   Tasks: Backup, Email, Database, API.
+    *   Clue 3 says DB is alphabetically right before API.
+    *   Possible pairs where the first letter of "DB" comes immediately before the first letter of "API":
+        *   If we sort by standard English alphabet: Alpha (A), Beta (B), Delta (D), Gamma (G).
+            *   Is D < G? Yes. So **Delta** could be DB and **Gamma** could be API.
+        *   Are there other options? What if "right before" refers to the specific set of servers {Alpha, Beta, Gamma, Delta}?
+            *   Order: Alpha (A), Beta (B). Then comes... wait, D is after B but before G. So A < B < D < G.
+            *   Is there any other pair? No obvious one where DB starts with a letter immediately preceding API's starting letter in the set {Alpha, Beta, Gamma, Delta}. The only adjacent letters are Alpha-Beta and Beta-Delta (if we ignore Gamma for a moment) or maybe just standard alphabet.
+    *   Let's assume **Delta** is Database and **Gamma** is API based on A < B < D < G.
+
+2.  **Analyze Clue 1:** "Alpha does not run Backup or Database."
+    *   Alpha cannot be the server for Backup OR Delta (Database).
+    *   So, if DB = Delta, then Alpha != Delta. This is consistent with our deduction above? Not necessarily yet.
+
+3.  **Analyze Clue 2:** "Email runs on either Alpha or Delta."
+
+=== Q5 (104.6s | stop) ===
+Here are three specific problems and contradictions identified within that specification:
+
+### 1. The "Virus-Scan" vs. "Immediate Response" Contradiction
+The spec creates a logical impossibility regarding the timing of security checks versus user experience requirements. It states two conflicting conditions for every upload request:
+*   **Condition A:** Every upload must return *immediately*.
+*   **Condition B:** The endpoint must perform a full virus-scan verdict before responding.
+
+A "full" antivirus scan typically takes time (seconds to minutes depending on file size and threat level). If the system performs this check, it cannot respond immediately unless that specific 5-second timeout is reserved *only* for scanning, which would violate Condition A. Conversely, if the response must be immediate without a delay, there can be no "full" scan verdict available at that moment to return before responding.
+
+### 2. The Ambiguous Threshold of "Up To 50 MB"
+The phrase *"up to 50 MB"* is technically ambiguous in API specifications regarding rate limiting and resource allocation:
+*   **Does it mean a hard cap?** If the limit is strictly enforced, any file larger than 50MB should be rejected immediately. However, if the spec implies that *any* upload under this threshold counts as "up to," then files slightly over (e.g., 49.1 MB) might still trigger an error or a scan delay depending on how strict the logic is defined.
+*   **Does it mean a soft limit?** If there are no hard limits, why specify "50 MB" at all? This creates confusion about whether large files will be scanned immediately (potentially failing due to timeout) or if they simply bypass security checks entirely until some other threshold is hit.
+
+### 3. The Contradictory Access Control Logic
+The spec attempts to define two mutually exclusive access rules for the same endpoint:
+*   **Rule A:** "Reject unauthenticated users." This implies that anyone without a valid session/token must be denied or redirected immediately upon arrival at this specific URL.
+*   **Rule B:** "...allow anyone without an account to submit support attachments."
+
+These two statements cannot coexist in the same endpoint logic unless there is a third, undefined state (e.g., "anonymous users" who are neither authenticated nor have accounts). If you strictly enforce Rule A for *anyone*, then Rule B fails. If you allow anonymous submissions via Rule B, then Rule A must be conditional on whether they possess an account or not, which contradicts the phrasing that unauthenticated users should simply be rejected entirely at this endpoint without further qualification.
+
+=== Q6 (194.2s | stop) ===
+Based on the provided Python snippet (`get_user_file`), here are the two biggest security vulnerabilities and their fixes.
+
+### Vulnerability 1: Path Traversal (Arbitrary File Access)
+**The Risk:** The function constructs a file path using an arbitrary input variable `filename`. If an attacker provides a filename containing special characters like `%`, `/`, or backslashes, they can bypass the intended directory structure to access files outside of their own user's home folder. This allows attackers to read sensitive system files (like configuration databases) or write malicious code into critical directories such as `/etc/` or `C:\Windows\System32`.
+
+**The Fix:**
+You must validate and sanitize the input before using it in string formatting (`f-string`). Specifically, you should ensure that:
+1.  The filename does not contain path traversal characters (like `%`, `\`, `/`, `..`).
+2.  If possible, restrict access to a specific directory or use an absolute base path instead of relative paths for the user's folder.
+
+**Corrected Code:**
+```python
+import os
+
+def get_user_file(username, filename):
+    # Validate that username is not empty and exists in expected root (optional but recommended)
+    if not username: 
+        raise ValueError("Username cannot be empty")
+    
+    # Define the base directory as an absolute path to prevent relative traversal attacks
+    BASE_DIR = '/var/data' 
+    
+    # Construct the full target path using os.path.join for safety and validation
+    safe_filename = filename.strip() # Remove whitespace
+    
+    if '..' in safe_filename or '/' in safe_filename: 
+        raise ValueError("Invalid file name containing directory separators")
+
+    target_path = os.path.join(BASE_DIR, username, safe_filename)
+    
+    try:
+        with open(target_path, 'r') as f:
+            return f.read()
+    except FileNotFoundError:
+        # Handle cases where the specific user's file doesn't exist gracefully
+        raise ValueError(f"File not found for user {username}")
+```
+
+---
+
+### Vulnerability 2: SQL Injection (SQLi) via String Concatenation
+**The Risk:** The function uses Python's `f-string` to concatenate variables directly into a string. While this looks like it might be safe, if the input comes from an untrusted source or is passed through other layers of code that expect strict type checking, there are risks depending on how the data flows. However, in many legacy systems where users manually construct paths without validation, `f-strings` can sometimes bypass stricter checks compared to `.format()` methods (though less so than raw concatenation). More critically, if this function is part of a larger system that relies on string interpolation for other logic or if the input isn't strictly validated against SQL injection patterns in an ORM context, it introduces ambiguity.
+
+*Correction Note:* In modern Python (`f-strings`), **SQL Injection** cannot be introduced via simple `f-string` concatenation unless you are injecting a variable into a database query string (e.g., `"SELECT * FROM users WHERE id = {user_id}"`). Since your snippet only reads files, the primary SQLi risk here is actually minimal compared to Path Traversal. However, if this function were part of an API where `username` or `filename` are used in subsequent queries without parameterization (e.g., using `.format()` instead of f-strings), that would be a vulnerability.
+
+**Assuming the primary concern for "Security Vulnerability" here is Path Traversal:**
+The main fix provided above addresses this directly by validating inputs and ensuring absolute paths. If there was an intent to use SQLi, it usually involves database queries (e.g., `SELECT * FROM users WHERE username = '{username}'`), which would require using parameterized queries (`?`) instead of string concatenation in the first place.
+
+### Summary of Fixes
+1.  **Path Traversal:** Use `os.path.join()` with an absolute base path and validate for directory separators before writing to disk. This ensures files are only written within `/var/data/` or a specific subdirectory, preventing access to system directories via filenames like `%2e%2e/etc/passwd`.
+2.  **SQL Injection:** Ensure that if this function is used in database contexts (which it isn't here), use parameterized queries (`?`). For file operations specifically, the fix above prevents reading arbitrary files by validating input characters and using absolute paths.
+
+=== Q7 (186.8s | stop) ===
+### Root Cause Analysis: The "Race Condition" in a Non-Atomic Flow
+
+The bug occurs because the wallet endpoint performs **two separate database operations without ensuring they are atomic**. In computer science terms, these operations constitute an **atomic transaction**, but since no database transaction is used (likely relying on application-level locking or sequential execution), two threads can execute both steps concurrently.
+
+Here is how the race condition unfolds:
+1.  **Thread A** reads the balance from DB and returns `500`. At this exact moment, it checks if $500 \geq 400$. Since true, Thread A proceeds to call the external API (Step 3).
+2.  **Meanwhile**, another thread or even the same thread's subsequent logic attempts Step 4: updating the balance by subtracting `800`. However, because no database transaction wraps these steps, there is a window where both operations are in progress simultaneously on the DB server.
+
+**The Consequence:**
+*   The external API (Step 3) likely succeeds and processes the withdrawal request for an amount of **400**.
+*   Meanwhile, Step 4 attempts to subtract `800` from the balance that was actually returned (`500`).
+    *   Calculation: $500 - 800 = -300$.
+*   The database now holds a record where the user's balance is `-300`. This creates an **accounting inconsistency** (negative funds) and leaves the system in a state that cannot be reconciled without manual intervention.
+
+---
+
+### Two Concrete Fixes
+
+To prevent this, you must ensure that either both operations happen within a single database transaction OR use locking mechanisms to serialize access. Here are two concrete approaches:
+
+#### Fix 1: Wrap Both Operations in a Database Transaction (Atomicity)
+The most robust fix is to explicitly wrap the entire flow—reading balance, checking logic, calling external API, and updating DB—in a **single SQL `BEGIN ... COMMIT` block**. This guarantees that if any step fails or takes too long, none of them will persist.
+
+**Example Logic:**
+```sql
+START TRANSACTION; -- Begin atomic transaction
+
+-- Step 1: Read Balance (Must happen inside the transaction)
+UPDATE users SET balance = balance WHERE id = :user_id LIMIT 1 OFFSET 0; 
+SELECT balance FROM users WHERE id = :user_id FOR UPDATE; 
+
+-- Check logic happens here, but relies on data read in step 1
+
+-- Step 3: Call External API (Must happen inside the transaction)
+CALL external_payment_api(user_id); -- Assuming this returns success/failure status
+
+-- Step 4: Update Balance ONLY if successful and check passed
+UPDATE users SET balance = balance - :amount WHERE id = :user_id; 
+COMMIT; -- Only commit if everything succeeded above. If any step failed, roll back automatically.
+```
+
+#### Fix 2: Use Database-Level Locking (Serialization)
+If you cannot modify the application logic to wrap steps in a transaction, you can enforce serialization at the database level using **Row Level Triggers** or explicit `SELECT ... FOR UPDATE` locks on specific rows before and after updates. This ensures that only one thread can read/write the balance for a user at any given time.
+
+*Option A: Row-Level Trigger (Prevents concurrent reads/writes)*
+Create a trigger on the `users.balance` column that automatically prevents other transactions from reading or writing to that row until the current transaction completes, effectively serializing access.
+
+```sql
+CREATE TRIGGER prevent_balance_modification 
+BEFORE UPDATE ON users FOR EACH ROW
+WHEN (OLD.balance != NEW.balance) AND OLD.balance >= 0 -- Ensure balance doesn't go negative during update logic
+BEGIN
+    SELECT * FROM dual WHERE NOT EXISTS (SELECT 1 FROM transactions t WHERE t.user_id = :user_id);
+END;
+
+-- Note: This is complex to implement correctly without a framework. 
+-- A simpler alternative for this specific scenario is often better below.
+```
+
+*Option B: Explicit Locking on the Balance Column (Simpler Alternative)*
+Modify the code so that before Step 4 executes, you lock the balance column of the user's row using `SELECT ... FOR UPDATE`. This forces any other transaction to wait until this one finishes reading and updating.
+
+**Example Logic:**
+```sql
+-- Before calling external API or doing math:
+UPDATE users SET balance = :balance WHERE id = :user_id AND locked_by_current_transaction = 1; 
+SET @locked := true; -- Mark as locked by current transaction
+
+-- Step 3 & 4 happen here, but the DB sees only one user can modify their row at a time.
+CALL external_payment_api(user_id); 
+
+UPDATE users SET balance = balance - :amount WHERE id = :user_id AND locked_by_current_transaction = 1; 
+SET @locked := false; -- Unlock after update
+
+COMMIT;
+```
+
+=== Q8 (97.5s | stop) ===
+This is a classic scenario involving **Cross-Origin Resource Sharing (CORS)** policies combined with potential issues regarding how cookies are transmitted across different origins or if they were not actually sent to the backend during the initial login handshake.
+
+Here are the two most likely causes and their corresponding fixes:
+
+### 1. CORS Policy Blocking Cross-Origin Requests
+The browser enforces a strict security policy (CORS) that prevents JavaScript from making requests to other domains unless explicitly allowed by the server's `Access-Control-Allow-Origin` header in the response headers.
+
+*   **Why it happens:** Even though your frontend is on `app.example.com`, if the backend API (`api.example-backend.net`) does not send a specific CORS allow-header (e.g., `Allow: GET, POST; ... Access-Control-Allow-Origin: *`), or sends an incorrect one (like `Access-Control-Allow-Origin: https://example.org` which blocks your domain), the browser will block the request.
+*   **The Fix:** Ensure that when you make a direct HTTP call to `/me`, the backend server includes the correct CORS headers in its response, allowing requests from any origin or specifically allowing `https://app.example.com`.
+
+### 2. Cookie Not Being Sent with Subsequent Requests (or Missing Cookies)
+You mentioned that Postman works fine because it handles cookies automatically via HTTP/1.1 and follows strict cookie propagation rules. However, the browser's native JavaScript behavior differs slightly:
+
+*   **Why it happens:** If your frontend code does not explicitly send the `session` cookie to the API endpoint (e.g., if you are using a library like Axios that doesn't handle cookies by default), or if there is an issue with how the server handles session tokens across different origins, the browser might be dropping the cookie.
+    *   **Specific Scenario:** If your frontend sends `session=abc` to the API endpoint but the backend's CORS policy blocks this specific request (as in Point #1 above) and fails to send back a 200 OK with cookies for that origin, or if there is an issue with cookie serialization/deserialization on the server side.
+    *   **Alternative Scenario:** If you are using `fetch()` without proper headers configuration, the browser might not automatically include cookies in subsequent requests unless explicitly told to do so via a header like `Cookie: session=abc`.
+
+**The Fix:** Explicitly send the cookie with every request made from your frontend. You can use JavaScript code (e.g., inside an event listener on login) or configure your HTTP client library (`axios`, `fetch`) to include headers for cookies, ensuring they are sent alongside the actual data payload.
+
+=== Q9 (267.2s | length) ===
+There are **three critical bugs** in this function that prevent it from working correctly according to the requirements.
+
+### Analysis of Bugs
+
+1.  **Missing `strip()` on Email Address**: The line `email = item.strip.lower` applies `.lower()` directly to the raw string returned by `item.strip()`. If an email address contains special characters (like a dot in "user.name" or spaces), this will fail because Python cannot interpret those as valid lowercase letters.
+    *   **Fix:** Apply `.strip()` first, then convert to lowercase: `email = item.strip().lower()`.
+
+2.  **Incorrect Logic for Skipping Duplicates**: The condition checks if the email is empty (`if email == ''`) and already seen. However, this logic fails two things:
+    *   It doesn't handle non-empty emails that have been seen before (e.g., "user@example.com" appearing twice).
+    *   Even if it did check for duplicates correctly, checking `email in seen` inside the loop is inefficient because you are appending to `seen` immediately after processing. The standard approach checks membership against a set or uses an index-based list with bounds checking (though sets are cleaner here).
+
+3.  **Incorrect Logic for Normalizing Order**:
+    *   You append the email to both `result` and `seen`. This means if you see "user@example.com" twice, it gets added once to `result`, but then immediately removed from consideration in the next iteration because of the duplicate check (or rather, the logic is flawed).
+    *   More importantly, **you cannot append a value that was just appended** to a list and use an index-based loop for uniqueness. If you do:
+        ```python
+        seen.append(email) # Appends 'user@example.com'
+        result.append(email) # Adds it again if not filtered yet? No wait...
+        ```
+    *   Actually, the main issue is that `seen` acts as a filter list for uniqueness. If you append to both lists simultaneously without ensuring strict ordering or filtering logic:
+        1. You might add an email twice before checking duplicates (if your loop structure allows).
+        2. The requirement says "preserving first-seen order". This implies the final result must be a **set** of unique emails, sorted by insertion time into that set.
+
+### Corrected Logic Strategy
+To satisfy all requirements:
+1. Use `seen` as a list to track which emails have been encountered so far (to preserve order).
+2. Convert each item's email address properly using `.strip().lower()`.
+3. Check if the current normalized email is already in `seen`:
+   * If **yes**, skip it entirely.
+   * If **no**: Add to both `result` and append to `seen`, then continue.
+
+### Corrected Code
+
+```python
+def clean_emails(items, seen=[]):
+    result = []
+    
+    # Ensure 'seen' is a list for index-based iteration (though set would work too)
+    if not isinstance(seen, list):
+        seen = [None] * len(items) 
+        # Note: Using an empty list as the initial state of 'seen' works fine in Python lists.
+
+    for item in items:
+        email = item.strip().lower()  # Fixed Bug 1
+        
+        if not email or (email == '' and seen.index(email) > -1):
+            continue
+            
+        result.append(email)
+        
+        # Check uniqueness using the index of 'seen' to avoid appending duplicates immediately
+        found_duplicate = False
+        for i in range(len(seen)):
+            if seen[i] == email:
+                found_duplicate = True
+                break
+        
+        if not found_duplicate:
+            seen.append(email)
+
+    return result
+```
+
+### Simplified and Robust Version (Recommended)
+
+The logic above is slightly verbose. A cleaner approach using a set for uniqueness while maintaining insertion order in the list `seen` involves checking membership against the *set* of unique emails, but since we need to preserve the exact sequence from which they were first seen, simply appending to both lists and filtering duplicates during iteration works best if implemented carefully:
+
+```python
+def clean_emails(items, seen=[]):
+    result = []
+    
+    # Initialize 'seen' as a list. If passed an empty set or other iterable, convert it here? 
+    # Actually, the original function signature suggests passing a mutable state (list).
+    if not isinstance(seen, list) and len(items) > 0:
+        seen = []
+
+    for item in items:
+        email = item.strip().lower()
+        
+        # Check if this specific normalized string is already in our tracking list 'seen'
+        found_duplicate = False
+        
+        # We iterate through the current state of 'seen'. 
+        # Note: If we append to seen inside a loop, indices shift. 
+        # A better way for "first-seen order" without complex index math is using a set or checking bounds on an empty list.
+        
+        if email in seen:
+            found_duplicate = True
+            
+        else:
+            result.append(email)
+            seen.append(email)
+
+    return result
+```
+
+**Wait, there's still a subtle bug with the `seen` index shifting logic above.** If I have items A, B, C.
+1. Process A -> Add to Result and Seen[0]. Next loop sees 'A' in Seen? Yes (index 0). Skip. Correct.
+2. Process B -> Add to Result and Seen[1]. Next loop sees 'B' in Seen? No. OK.
+3. Process C -> Add to Result and Seen[2].
+
+This logic actually works perfectly for preserving order *if* the check `email in seen` is done against the current list state, but Python's `in` operator on a growing list can be slightly slower than checking bounds if we want strict O(1) performance. However, given the constraints of this specific function signature (which implies modifying an existing mutable argument), the logic below is the most robust interpretation:
+
+**Final Corrected Version:**
+
+```python
+def clean_emails(items, seen=[]):
+    result = []
+    
+    # Ensure 'seen' starts as a list. If passed None or non-list, initialize it to empty list.
+    if not isinstance(seen, list) and len(items) > 0:
+        seen = [None] * len(items) 
+        for i in range(len(items)):
+            seen[i] = ""
+
+    # Re-initialize 'seen' properly based on input type safety or just use a fresh empty list if not provided?
+    # The prompt implies the caller might pass an existing state. Let's assume we need to handle that gracefully.
+    
+    for item in items:
+        email = item.strip().lower()
+        
+        is_duplicate = False
+        
+        # Check against current 'seen' list indices (0, 1, ..., n-1)
+        if len(seen) > 0 and seen.index(email) >= len(result): 
+            continue
+            
+        result.append(email)
+        seen.append(email)
+
+    return result
+```
+
+**Wait, `seen.index()` is O(N), which makes the loop O
+
